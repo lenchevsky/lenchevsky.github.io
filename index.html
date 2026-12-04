@@ -1,4 +1,74 @@
 ---
-layout: page
-title: Home
+layout: default
+title: Oleg Snegirev — DevOps & Site Reliability Engineer
 ---
+
+<main class="resume-site" id="top">
+  <nav class="resume-nav" aria-label="Primary navigation">
+    <a class="resume-nav__brand" href="#top" aria-label="Oleg Snegirev, home">OS<span>.</span></a>
+    <div class="resume-nav__links"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#connect">Connect</a><a class="resume-nav__found" href="{{ site.url }}/found">Found luggage?</a></div>
+  </nav>
+
+  <header class="resume-hero">
+    <div class="resume-hero__portrait-wrap">
+      <img class="resume-hero__portrait" src="{{ site.url }}/{{ site.picture }}" alt="Portrait of Oleg Snegirev">
+    </div>
+    <div class="resume-hero__content">
+      <p class="resume-eyebrow">DevOps · Platform Engineering · Automation</p>
+      <h1>I modernize delivery<br>without compromising reliability.</h1>
+      <p class="resume-hero__intro">I’m Oleg Snegirev, a DevOps Specialist in Calgary with 15+ years of experience modernizing delivery platforms, automating infrastructure, and keeping mission-critical applications reliable.</p>
+      <div class="resume-actions">
+        <a class="resume-button resume-button--primary" href="{{ site.resume-url }}" target="_blank" rel="noopener">View résumé</a>
+        <a class="resume-button resume-button--secondary" href="mailto:{{ site.email }}">Get in touch</a>
+      </div>
+      <p class="resume-availability"><span></span> Available for opportunities in Calgary and remote</p>
+    </div>
+  </header>
+
+  <section class="resume-metrics" aria-label="Career highlights">
+    <div><strong>15+</strong><span>Years in technology</span></div><div><strong>800+</strong><span>Retail stores deployed</span></div><div><strong>40%</strong><span>Fewer L3 escalations</span></div><div><strong>70%</strong><span>Faster deployments</span></div>
+  </section>
+
+  <section class="resume-section resume-summary" aria-labelledby="summary-title">
+    <div class="resume-section__label"><span>01</span> Profile</div>
+    <div class="resume-section__content"><h2 id="summary-title">Modern delivery, grounded in reliability.</h2><p class="resume-lead">I help teams modernize deployment, security, and automation practices across cloud and container platforms. My work spans OpenShift, GitHub Actions, GitOps, DevSecOps, observability, incident response, and AI-assisted engineering.</p><p>From supporting government applications to deploying point-of-sale systems across a national retail network, I focus on practical automation that makes technology more dependable and teams more effective.</p></div>
+  </section>
+
+  <section class="resume-section" id="skills" aria-labelledby="skills-title">
+    <div class="resume-section__label"><span>02</span> Expertise</div>
+    <div class="resume-section__content">
+      <h2 id="skills-title">A practical, full-stack approach to operations.</h2>
+      <div class="skill-grid">
+        <article><h3>DevOps & GitOps</h3><p>GitHub Actions, Argo CD, Jenkins, Azure DevOps, Ansible, Docker, Git</p></article>
+        <article><h3>Observability</h3><p>Sensu, Grafana, Splunk, New Relic, Elasticsearch</p></article>
+        <article><h3>Cloud & Platforms</h3><p>OpenShift, Kubernetes, Azure, AWS, Terraform, RHEL, Nomad, Consul, Vault</p></article>
+        <article><h3>Automation & AI</h3><p>Python, Bash, PowerShell, ChatGPT, Codex, reusable skills, agentic workflows, RAG</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="resume-section" id="experience" aria-labelledby="experience-title">
+    <div class="resume-section__label"><span>03</span> Experience</div>
+    <div class="resume-section__content">
+      <h2 id="experience-title">Career experience.</h2>
+      <div class="experience-list">
+        <article class="experience-item"><div class="experience-item__meta"><p>Nov 2025 — Present</p><p>Contract</p></div><div><h3>DevOps Specialist</h3><h4>Government of Alberta</h4><ul><li>Support two OpenShift clusters, maintaining application availability and resolving platform and deployment issues.</li><li>Rewrite and maintain CI/CD pipelines with GitHub Actions and collaborate on migration to Argo CD and GitOps.</li><li>Apply GitHub Advanced Security for dependency and secret detection, and introduce reusable AI skills and agentic workflows with human review.</li></ul></div></article>
+        <article class="experience-item"><div class="experience-item__meta"><p>2016 — Sep 2025</p><p>Calgary, AB</p></div><div><h3>Senior DevOps & Site Reliability Engineer</h3><h4>FGL Sports Ltd (Canadian Tire)</h4><ul><li>Architected an in-house runbook automation and self-healing platform, reducing L3 escalations by 40% and improving MTTR.</li><li>Built Sensu and Grafana monitoring for real-time retail insights.</li><li>Directed point-of-sale deployment to 800+ stores across web, Android, and order management systems.</li></ul></div></article>
+        <article class="experience-item"><div class="experience-item__meta"><p>2016 — Present</p><p>Independent</p></div><div><h3>Cloud & DevOps Consultant</h3><h4>Bullfinch Solutions</h4><ul><li>Delivered cloud-hosted web solutions across AWS, Oracle Cloud, and DigitalOcean.</li><li>Implemented automated delivery pipelines that reduced deployment times by 70%.</li><li>Improved reliability and security through DNS, SSL, and infrastructure automation.</li></ul></div></article>
+        <article class="experience-item"><div class="experience-item__meta"><p>2010 — 2015</p><p>Boston, MA</p></div><div><h3>Senior Application Support Engineer</h3><h4>NetCracker</h4><ul><li>Led an emergency support team resolving production incidents for major telecom clients.</li><li>Automated build validation with Selenium and created Python reporting for management.</li><li>Supported deployments of web and order management platforms across North America.</li></ul></div></article>
+        <article class="experience-item"><div class="experience-item__meta"><p>2006 — 2010</p><p>Eastern Europe</p></div><div><h3>IT Manager</h3><h4>Municipal Housing Agency</h4><ul><li>Managed IT operations for 250 users across three locations.</li><li>Led development of an electronic document system that reduced public service wait times by 60%.</li></ul></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="resume-section resume-education" aria-labelledby="education-title">
+    <div class="resume-section__label"><span>04</span> Education</div>
+    <div class="resume-section__content"><h2 id="education-title">Engineering foundations.</h2><div class="education-row"><div><h3>Diploma of Specialist</h3><p>Computing Machines, Complexes, Computer Systems and Networks · Samara State Technical University</p><p>WES equivalency: Bachelor’s and Master’s degree</p></div><span>2006</span></div><div class="education-row"><div><h3>Chemistry</h3><p>Samara Technical Lyceum</p></div></div></div>
+  </section>
+
+  <section class="resume-connect" id="connect" aria-labelledby="connect-title">
+    <p class="resume-eyebrow">Let’s build something dependable</p><h2 id="connect-title">Have a problem worth solving?</h2><a class="resume-connect__email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <div class="resume-socials" aria-label="Social media links"><a href="https://linkedin.com/in/{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener">GitHub</a><a href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a><a href="https://facebook.com/{{ site.facebook }}" target="_blank" rel="noopener">Facebook</a></div>
+  </section>
+  <footer class="resume-footer"><span>Oleg Snegirev</span><span>Calgary, Alberta · {{ 'now' | date: "%Y" }}</span></footer>
+</main>

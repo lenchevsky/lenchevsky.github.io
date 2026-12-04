@@ -1,22 +1,22 @@
 # main text of home
 name: Oleg Snegirev
-bio: DevOps/Application Support Analyst. Available for New Opportunities in Calgary and Remotely. 
+bio: DevOps Specialist in Calgary, modernizing delivery with OpenShift, GitHub Actions, GitOps, DevSecOps, and AI-assisted automation.
 
 # twitter summary info
-description: A blog about technology and stuff related
+description: Oleg Snegirev — DevOps Specialist in Calgary focused on platform engineering, GitOps, application reliability, and automation.
 
 # if it's an external image, update below for true
 # better with square images
 external-image: false
-picture: assets/images/prisma_me.jpg
+picture: assets/images/oleg-snegirev-2025.jpg
 
 # If you want to include your resume, set to true
 # and specify source (external or local).
 resume: true
-resume-external: true
-resume-url: https://1drv.ms/b/c/8ee25553dd3587a2/EYmcTzXB-TdOmTIiYkj95qMBEES3Fkm65837hbGG05fu9w?e=cW2WxR
+resume-external: false
+resume-url: assets/resume/oleg-snegirev-resume-2026.pdf
 
-url: https://lenchevsky.github.io/
+url: https://lenchevsky.github.io
 # your url: http://USERNAME.github.io
 
 permalink: /:title/
@@ -39,7 +39,8 @@ facebook: ol.snegirev
 instagram: olegsnegirev
 linkedin: snegirev
 github: lenchevsky
-email: ol.snegirev@gmail.com
+email: oleg.jobs@bullfinch.ca
+travel-email: oleg.travel@bullfinch.ca
 # stackoverflow: 7044681/mystackoverflow
 # quora: userquora
 # reddit: username
@@ -55,7 +56,7 @@ authors:
         name: Oleg Snegirev
         bio: DevOps/Application Support Analyst
         external-image: false
-        picture: assets/images/prisma_me.jpg
+        picture: assets/images/oleg-snegirev-2025.jpg
         twitter: lenchevsky
         linkedin: snegirev
 
@@ -63,18 +64,18 @@ authors:
 # do you want a larger site? change the option below
 # options: [normal, large] | default: normal
 # normal = 560px / large = 810px
-width: normal
+width: large
 
 # if you don't need pagination, comment the *paginate* configs below
 # paginate: 5
 # paginate_path: "blog/:num/"
 
 # if you don't need projects, comment the *projects* configs below
-projects: true
+projects: false
 
 # if you don't need "about" or "blog", comment them out below
-about: true
-blog: true
+about: false
+blog: false
 
 # do you want to show the "read time" of the posts?
 read-time: true

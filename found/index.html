@@ -1,0 +1,65 @@
+---
+layout: default
+title: Found Oleg's luggage?
+description: Contact Oleg Snegirev about found luggage.
+---
+
+<main class="found-page">
+  <nav class="found-nav">
+    <a class="found-nav__brand" href="{{ site.url }}/" aria-label="Oleg Snegirev home">OS<span>.</span></a>
+    <div class="language-picker" aria-label="Choose language">
+      <button type="button" data-language="en" class="active" aria-pressed="true">EN</button>
+      <button type="button" data-language="fr" aria-pressed="false">FR</button>
+      <button type="button" data-language="es" aria-pressed="false">ES</button>
+    </div>
+  </nav>
+
+  <section class="found-card" aria-live="polite">
+    <div class="found-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48" role="img"><path d="M16 13V9a8 8 0 0 1 16 0v4M10 13h28a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4Zm8 0v30m12-30v30"/></svg>
+    </div>
+    <p class="found-eyebrow" data-copy="eyebrow">Thank you for scanning</p>
+    <h1 data-copy="title">Found my luggage?</h1>
+    <p class="found-intro" data-copy="intro">It belongs to <strong>Oleg Snegirev</strong>. Thank you for helping me get it home safely.</p>
+
+    <div class="found-actions">
+      <a class="found-action found-action--primary" href="tel:+15878897258">
+        <span class="found-action__icon" aria-hidden="true">☎</span>
+        <span><strong data-copy="call">Call Oleg</strong><small>+1 587 889 7258</small></span>
+      </a>
+      <a class="found-action" href="sms:+15878897258?body=Hi%20Oleg%2C%20I%20found%20your%20luggage.">
+        <span class="found-action__icon" aria-hidden="true">✉</span>
+        <span><strong data-copy="text">Send a text message</strong><small data-copy="fastest">Usually the fastest option</small></span>
+      </a>
+      <a class="found-action" href="mailto:{{ site.travel-email }}?subject=I%20found%20your%20luggage&amp;body=Hi%20Oleg%2C%20I%20found%20your%20luggage.">
+        <span class="found-action__icon" aria-hidden="true">@</span>
+        <span><strong data-copy="email">Send an email</strong><small>{{ site.travel-email }}</small></span>
+      </a>
+    </div>
+
+    <div class="found-note">
+      <strong data-copy="next">What happens next?</strong>
+      <p data-copy="nextDetail">I’ll reply as soon as possible and arrange a convenient, safe way to collect it.</p>
+    </div>
+  </section>
+
+  <footer class="found-footer"><span>Oleg Snegirev</span><a href="{{ site.url }}/" data-copy="profile">Professional profile</a></footer>
+</main>
+
+<script>
+(function () {
+  var translations = {
+    en: {eyebrow:'Thank you for scanning',title:'Found my luggage?',intro:'It belongs to <strong>Oleg Snegirev</strong>. Thank you for helping me get it home safely.',call:'Call Oleg',text:'Send a text message',fastest:'Usually the fastest option',email:'Send an email',next:'What happens next?',nextDetail:'I’ll reply as soon as possible and arrange a convenient, safe way to collect it.',profile:'Professional profile'},
+    fr: {eyebrow:'Merci d’avoir scanné',title:'Vous avez trouvé mes bagages?',intro:'Ils appartiennent à <strong>Oleg Snegirev</strong>. Merci de m’aider à les récupérer en toute sécurité.',call:'Appeler Oleg',text:'Envoyer un SMS',fastest:'Généralement le moyen le plus rapide',email:'Envoyer un courriel',next:'Que se passe-t-il ensuite?',nextDetail:'Je répondrai dès que possible afin d’organiser une récupération simple et sécuritaire.',profile:'Profil professionnel'},
+    es: {eyebrow:'Gracias por escanear',title:'¿Encontraste mi equipaje?',intro:'Pertenece a <strong>Oleg Snegirev</strong>. Gracias por ayudarme a recuperarlo de forma segura.',call:'Llamar a Oleg',text:'Enviar un mensaje',fastest:'Normalmente es la opción más rápida',email:'Enviar un correo',next:'¿Qué sucede después?',nextDetail:'Responderé lo antes posible para coordinar una entrega cómoda y segura.',profile:'Perfil profesional'}
+  };
+  document.querySelectorAll('[data-language]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var lang = button.getAttribute('data-language');
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-copy]').forEach(function (node) { node.innerHTML = translations[lang][node.getAttribute('data-copy')]; });
+      document.querySelectorAll('[data-language]').forEach(function (item) { var active = item === button; item.classList.toggle('active', active); item.setAttribute('aria-pressed', active); });
+    });
+  });
+}());
+</script>

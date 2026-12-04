@@ -1,0 +1,182 @@
+$found-navy: #0b1f33
+$found-blue: #1b63e8
+$found-muted: #637384
+$found-line: #dce4ec
+
+.found-page
+    min-height: 100vh
+    max-width: 620px
+    margin: 0 auto
+    padding: 0 2rem
+    color: $found-navy
+
+.found-nav
+    height: 82px
+    display: flex
+    align-items: center
+    justify-content: space-between
+
+.found-nav__brand
+    color: $found-navy
+    font-size: 2.2rem
+    font-weight: 800
+    text-decoration: none
+    span
+        color: $found-blue
+
+.language-picker
+    display: flex
+    padding: .4rem
+    background: #eaf1ff
+    border-radius: 999px
+    button
+        min-width: 42px
+        min-height: 36px
+        padding: 0 .9rem
+        border: 0
+        background: transparent
+        color: $found-muted
+        border-radius: 999px
+        font: inherit
+        font-size: 1.3rem
+        font-weight: 700
+        cursor: pointer
+    .active
+        background: white
+        color: $found-navy
+        box-shadow: 0 2px 8px rgba(11,31,51,.1)
+
+.found-card
+    margin: 3rem 0 5rem
+    padding: 5rem
+    background: white
+    border: 1px solid $found-line
+    box-shadow: 0 24px 70px rgba(11,31,51,.1)
+    text-align: center
+    h1
+        margin: 0 0 1.5rem
+        color: $found-navy
+        font-size: 4.2rem
+        line-height: 1.1
+        letter-spacing: -.12rem
+
+.found-icon
+    width: 76px
+    height: 76px
+    display: grid
+    place-items: center
+    margin: 0 auto 2.5rem
+    background: #eaf1ff
+    border-radius: 50%
+    svg
+        width: 40px
+        fill: none
+        stroke: $found-blue
+        stroke-width: 2.5
+        stroke-linecap: round
+        stroke-linejoin: round
+
+.found-eyebrow
+    margin: 0 0 1rem
+    color: $found-blue
+    font-size: 1.3rem
+    font-weight: 700
+    letter-spacing: .12rem
+    text-transform: uppercase
+
+.found-intro
+    max-width: 410px
+    margin: 0 auto 3.5rem
+    color: $found-muted
+    font-size: 1.7rem
+    line-height: 1.65
+    strong
+        color: $found-navy
+        font-weight: 700
+
+.found-actions
+    display: grid
+    gap: 1.2rem
+
+.found-action
+    min-height: 76px
+    display: flex
+    align-items: center
+    gap: 1.6rem
+    padding: 1.4rem 1.8rem
+    border: 1px solid $found-line
+    color: $found-navy
+    text-align: left
+    text-decoration: none
+    transition: .2s ease
+    &:hover
+        border-color: $found-blue
+        transform: translateY(-1px)
+    span:last-child
+        display: grid
+        gap: .5rem
+    strong
+        font-size: 1.6rem
+    small
+        color: $found-muted
+        font-size: 1.3rem
+
+.found-action--primary
+    background: $found-navy
+    border-color: $found-navy
+    color: white
+    small
+        color: #c7d4e3
+    &:hover
+        background: $found-blue
+        border-color: $found-blue
+
+.found-action__icon
+    width: 42px
+    height: 42px
+    display: grid
+    place-items: center
+    flex: 0 0 auto
+    background: rgba(27,99,232,.1)
+    border-radius: 50%
+    color: $found-blue
+    font-size: 1.8rem
+.found-action--primary .found-action__icon
+    background: rgba(255,255,255,.12)
+    color: white
+
+.found-note
+    margin-top: 3rem
+    padding: 2rem
+    background: #f7f9fc
+    text-align: left
+    strong
+        font-size: 1.4rem
+    p
+        margin: .8rem 0 0
+        color: $found-muted
+        font-size: 1.4rem
+        line-height: 1.55
+
+.found-footer
+    display: flex
+    justify-content: space-between
+    padding: 0 0 3rem
+    color: $found-muted
+    font-size: 1.3rem
+    a
+        color: $found-muted
+
+@media only screen and (max-width: 560px)
+    .found-page
+        padding: 0 1.2rem
+    .found-nav
+        height: 70px
+    .found-card
+        margin-top: 1rem
+        padding: 3.5rem 2rem
+        box-shadow: none
+    .found-card h1
+        font-size: 3.5rem
+    .found-footer
+        padding: 0 1rem 2rem
